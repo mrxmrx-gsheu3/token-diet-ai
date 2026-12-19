@@ -1,0 +1,2 @@
+# token-diet-ai runs on 100% pure Python 3 standard library!
+# Zero mandatory packages required — works out of the box on Termux, Linux, macOS & Windows.

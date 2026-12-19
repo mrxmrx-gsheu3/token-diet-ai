@@ -1,0 +1,11 @@
+---
+description: token-diet-ai rules for Cursor — compress large inputs, guard secrets, and route free OpenAI-compatible AI APIs.
+globs: "**/*"
+alwaysApply: false
+---
+
+# token-diet-ai
+
+- Compress large JSON, logs, HTML, diffs, or source files with `python3 scripts/token_diet.py <file> --guard --cache` before reading them into context.
+- Never commit `.env` or expose real API keys.
+- Run `python3 scripts/free_router.py --doctor` to inspect OS, disk, Ollama, and configured free-tier APIs.
